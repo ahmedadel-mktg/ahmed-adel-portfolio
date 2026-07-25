@@ -1,2 +1,1 @@
-import AdminLogin from "../../components/AdminLogin";
-export default function AdminPage(){return <AdminLogin/>}
+export default function Admin(){return <main style={{padding:40,fontFamily:"Arial"}}><h1>Admin dashboard coming next</h1><p>This private area will be connected to Supabase Auth and the project manager in the next phase.</p></main>}

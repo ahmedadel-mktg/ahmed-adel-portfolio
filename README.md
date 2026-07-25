@@ -1,5 +1,5 @@
-# Ahmed Adel Portfolio V2
-Portfolio V2
-Next.js foundation for a public portfolio and private admin area.
+# Ahmed Adel Portfolio V3
 
-Next setup: connect Supabase Auth, Database and Storage, then deploy to Vercel.
+Light editorial portfolio direction using Warm Ivory, Deep Navy and Cobalt Blue.
+
+The project list is based on the public projects listed on Ahmed Adel's Behance profile. Project cards currently link to the Behance profile; the next CMS phase will replace these with uploaded cover images and full case-study pages.
